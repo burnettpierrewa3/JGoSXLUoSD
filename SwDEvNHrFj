@@ -1,0 +1,6 @@
+import random
+
+animals = ['dog', 'cat', 'rabbit', 'hamster', 'guinea pig']
+random_animal = random.choice(animals)
+
+print("The random animal is:", random_animal)
